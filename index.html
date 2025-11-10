@@ -1,0 +1,251 @@
+git init
+git add .
+git commit -m "Anniversary invitation"
+git remote add origin https://github.com/vigneshmeyyappan11-max/anniversary-invite.git
+git branch -M main
+git push -u origin main
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anniversary Date Invitation ❤️</title>
+  <meta name="description" content="A sweet, single‑page invitation with a timeline for our anniversary date." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1421;
+      --card:#151c2d;
+      --ink:#e7ecff;
+      --muted:#aeb7d9;
+      --accent:#ff6b9e;
+      --accent-2:#ffd166;
+      --line:#2a375a;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;
+      color:var(--ink);
+      background:radial-gradient(1200px 600px at 80% -10%, rgba(255,107,158,.12), transparent 60%),
+                 radial-gradient(800px 600px at -10% 110%, rgba(255,209,102,.10), transparent 60%),
+                 linear-gradient(180deg, #0c1020 0%, #0f1421 60%);
+      line-height:1.6;
+    }
+    .wrap{max-width:980px;margin:0 auto;padding:24px}
+    header{
+      display:grid;gap:14px;justify-items:center;text-align:center;margin:24px 0 12px
+    }
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+    .badge .dot{width:8px;height:8px;border-radius:50%;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+    h1{font-size:clamp(28px,4.2vw,46px);margin:0;line-height:1.1;letter-spacing:.3px}
+    h1 .heart{display:inline-block;filter:drop-shadow(0 6px 14px rgba(255,107,158,.45));}
+    p.lead{max-width:720px;color:var(--muted);margin:0 auto}
+
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.03), transparent 60%), var(--card);
+      border:1px solid var(--line);
+      border-radius:20px; padding:22px; box-shadow:0 10px 30px rgba(0,0,0,.25);
+    }
+    .grid{display:grid;gap:18px}
+    @media (min-width:860px){
+      .grid{grid-template-columns: 1.1fr .9fr}
+    }
+
+    .timeline{position:relative;padding-left:26px}
+    .timeline::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:linear-gradient(var(--line),rgba(255,255,255,.08),var(--line))}
+    .tl-item{position:relative;padding:14px 12px 14px 16px;border-radius:14px;transition:transform .2s ease, background .3s ease}
+    .tl-item:hover{transform:translateY(-2px);background:rgba(255,255,255,.02)}
+    .tl-time{font-weight:700;color:#fff;font-size:15px;letter-spacing:.4px}
+    .tl-dot{position:absolute;left:-2px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--card);border:2px solid var(--accent);box-shadow:0 0 0 3px rgba(255,107,158,.18)}
+    .tl-title{margin:4px 0 2px;font-weight:600}
+    .tl-desc{color:var(--muted);font-size:14px;margin:0}
+
+    .details{display:grid;gap:10px}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--ink)}
+    .pill svg{opacity:.85}
+
+    .cta-bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .btn{appearance:none;border:none;cursor:pointer;padding:12px 16px;border-radius:14px;font-weight:700;letter-spacing:.3px}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#ff8fb7);color:#21040c;box-shadow:0 8px 22px rgba(255,107,158,.35)}
+    .btn-ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+    .btn:focus{outline:2px solid rgba(255,255,255,.2);outline-offset:2px}
+
+    footer{color:var(--muted);text-align:center;margin:22px 0 34px}
+    .sig{opacity:.9}
+
+    /* subtle entrance */
+    .fade-up{opacity:0;transform:translateY(10px);animation:fadeUp .6s ease forwards}
+    .fade-up:nth-child(1){animation-delay:.05s}
+    .fade-up:nth-child(2){animation-delay:.12s}
+    .fade-up:nth-child(3){animation-delay:.18s}
+    .fade-up:nth-child(4){animation-delay:.24s}
+    .fade-up:nth-child(5){animation-delay:.30s}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+
+    a{color:inherit}
+    a.link{color:#cdd6ff;text-decoration:none;border-bottom:1px dashed rgba(205,214,255,.45)}
+    a.link:hover{filter:brightness(1.15)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="fade-up">
+      <span class="badge"><span class="dot"></span> Anniversary Date</span>
+      <h1>You're invited to a day of <span class="heart">💖</span> & adventure</h1>
+      <p class="lead">I would love for you to spend a special day with me. Here's the plan I put together—packed with little moments and big smiles.</p>
+    </header>
+
+    <main class="grid">
+      <!-- Timeline Card -->
+      <section class="card fade-up">
+        <h2 style="margin:0 0 8px 0;font-size:20px">Our Day, Stop by Stop</h2>
+        <div class="timeline">
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-time">11:00</div>
+            <div class="tl-title">Pick up at your place</div>
+            <p class="tl-desc">I'll be there right on time—can't wait to see you.</p>
+          </article>
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-time">11:15</div>
+            <div class="tl-title">Bus to VivoCity</div>
+            <p class="tl-desc">A long ride together to chat, laugh, and enjoy the view.</p>
+          </article>
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-time">12:30</div>
+            <div class="tl-title">Lunch at Genki Sushi</div>
+            <p class="tl-desc">Sushi conveyor + us = perfect combo.</p>
+          </article>
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-time">14:00</div>
+            <div class="tl-title">Timezone arcade date</div>
+            <p class="tl-desc">Air hockey, shooters, and lots of tickets. Game on!</p>
+          </article>
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-time">16:00</div>
+            <div class="tl-title">Bus to Marina Bay Sands</div>
+            <p class="tl-desc">Swapping malls for skyline views.</p>
+          </article>
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-time">17:30</div>
+            <div class="tl-title">Walk around Marina Bay Sands</div>
+            <p class="tl-desc">Golden hour strolls and soft city light.</p>
+          </article>
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="tl-time">18:45</div>
+            <div class="tl-title">Dinner at LAVO</div>
+            <p class="tl-desc">Date‑night dinner, hopefully with a sunset view and a glass of wine.</p>
+          </article>
+        </div>
+
+        <div class="cta-bar">
+          <button class="btn btn-primary" id="saveIcs">Add to Calendar</button>
+          <a class="btn btn-ghost" href="#rsvp" role="button">RSVP</a>
+        </div>
+      </section>
+
+      <!-- Details Card -->
+      <section class="card details fade-up" aria-labelledby="rsvp">
+        <h2 id="rsvp" style="margin:0 0 8px 0;font-size:20px">Little details</h2>
+        <div class="pill" title="Dress code">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 4l4 3 4-3m-4 3v13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 20h6l2-8-5-2-5 2 2 8z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Casual & comfy (arcade friendly)
+        </div>
+        <div class="pill" title="Bring">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 6v12m6-6H6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          EZ‑Link / travel card, good vibes, and your smile
+        </div>
+        <div class="pill" title="Notes">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 7a3 3 0 013-3h6l5 5v8a3 3 0 01-3 3H7a3 3 0 01-3-3V7z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 4v5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          We can adjust any timing if we feel like it 💫
+        </div>
+        <div class="card" style="background:transparent;border-style:dashed">
+          <p style="margin:0;color:var(--muted);font-size:14px">Want to personalize this? Edit the headline, add a date, or tweak stops. Everything’s in this one file.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small class="sig">Made with ♥ for us</small>
+    </footer>
+  </div>
+
+  <script>
+    // --- Simple .ics generator (no specific date set) ---
+    // If you know the anniversary date, set it below in YYYY-MM-DD to create timed calendar entries.
+    const ANNIVERSARY_DATE = ""; // e.g., "2025-12-18" (local time)
+
+    const plan = [
+      { time:"11:00", title:"Pick up at your place", desc:"I'll be there right on time—can't wait to see you." },
+      { time:"11:15", title:"Bus to VivoCity", desc:"A long ride together to chat, laugh, and enjoy the view." },
+      { time:"12:30", title:"Lunch at Genki Sushi", desc:"Sushi conveyor + us = perfect combo." },
+      { time:"14:00", title:"Timezone arcade date", desc:"Air hockey, shooters, and lots of tickets. Game on!" },
+      { time:"16:00", title:"Bus to Marina Bay Sands", desc:"Swapping malls for skyline views." },
+      { time:"17:30", title:"Walk around Marina Bay Sands", desc:"Golden hour strolls and soft city light." },
+      { time:"18:45", title:"Dinner at LAVO", desc:"Date‑night dinner, hopefully with a sunset view and a glass of wine." }
+    ];
+
+    function toDateTime(dateStr, timeStr){
+      const [hh,mm] = timeStr.split(":").map(Number);
+      const d = new Date(dateStr + "T" + String(hh).padStart(2,'0') + ":" + String(mm).padStart(2,'0'));
+      return d;
+    }
+
+    function fmtICS(dt){
+      // returns YYYYMMDDTHHMMSS format in local time (no TZ for simplicity)
+      const y = dt.getFullYear();
+      const m = String(dt.getMonth()+1).padStart(2,'0');
+      const d = String(dt.getDate()).padStart(2,'0');
+      const H = String(dt.getHours()).padStart(2,'0');
+      const M = String(dt.getMinutes()).padStart(2,'0');
+      const S = String(dt.getSeconds()).padStart(2,'0');
+      return `${y}${m}${d}T${H}${M}${S}`;
+    }
+
+    function downloadICS(filename, text){
+      const blob = new Blob([text], {type:'text/calendar;charset=utf-8'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = filename; a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    document.getElementById('saveIcs').addEventListener('click', () => {
+      if(!ANNIVERSARY_DATE){
+        ANNIVERSARY_DATE = "2026-03-27"
+        alert('Set ANNIVERSARY_DATE near the bottom of the file to generate calendar entries.');
+        return;
+      }
+
+      const dtstamp = fmtICS(new Date());
+      let ics = `BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//Anniversary Invite//EN\nCALSCALE:GREGORIAN\nMETHOD:PUBLISH\n`;
+
+      for(let i=0;i<plan.length;i++){
+        const start = toDateTime(ANNIVERSARY_DATE, plan[i].time);
+        // default each stop to 45 minutes unless it's the last item (90m dinner)
+        const durMin = i === plan.length-1 ? 90 : 45;
+        const end = new Date(start.getTime() + durMin*60000);
+
+        const uid = `${start.getTime()}-${i}@anniversary.local`;
+        const summary = plan[i].title;
+        const desc = plan[i].desc.replace(/\n/g,'\\n');
+
+        ics += `BEGIN:VEVENT\nDTSTAMP:${dtstamp}\nUID:${uid}\nDTSTART:${fmtICS(start)}\nDTEND:${fmtICS(end)}\nSUMMARY:${summary}\nDESCRIPTION:${desc}\nEND:VEVENT\n`;
+      }
+
+      ics += `END:VCALENDAR`;
+      downloadICS('anniversary-plan.ics', ics);
+    });
+  </script>
+</body>
+</html>
